@@ -2,63 +2,123 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SkillBridge AI</title>
+<title>SkillBridge AI - Rural Students Kosam AI Career Guide</title>
 <style>
-body{font-family:Arial;margin:0;background:#f5f7ff;color:#222;text-align:center}
-header{background:#4f46e5;color:white;padding:40px 20px}
-header h1{font-size:32px;margin:0}
-header p{font-size:16px}
-.btn{display:inline-block;background:#ff9800;color:white;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:bold;margin-top:15px}
-.card{background:white;margin:15px;padding:20px;border-radius:15px;box-shadow:0 2px 10px #ddd;text-align:left}
-.card h3{color:#4f46e5}
-footer{background:#222;color:white;padding:15px;font-size:14px}
-input,select{width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+*{box-sizing:border-box}
+body{font-family:Arial;margin:0;background:#f8f9ff;color:#222}
+header{background:linear-gradient(135deg,#4a46e5,#7c3aed);color:white;padding:50px 20px;text-align:center}
+header h1{font-size:36px;margin:0}
+header p{font-size:17px;opacity:.95}
+.btn{display:inline-block;background:#ff9800;color:white;padding:13px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
+.btn2{background:white;color:#4a46e5}
+section{max-width:900px;margin:auto;padding:20px}
+.card{background:white;padding:22px;border-radius:16px;box-shadow:0 4px 15px #e0e0ff;margin:15px 0}
+.card h2{color:#4a46e5;margin-top:0}
+.step{background:#eef2ff;padding:14px;border-radius:12px;margin:10px 0;border-left:5px solid #4a46e5}
+input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:10px;font-size:15px}
+button{width:100%;padding:13px;background:#4a46e5;color:white;border:none;border-radius:10px;font-size:16px;font-weight:bold}
+#result{background:#e8f5e9;padding:16px;border-radius:12px;margin-top:12px;display:none;font-weight:bold;line-height:1.6}
+.course{background:#f5f3ff;padding:14px;border-radius:12px;margin:10px 0}
+.badge{display:inline-block;background:#fff3cd;padding:5px 12px;border-radius:20px;font-size:13px;font-weight:bold;margin:3px}
+.team{text-align:center;background:#1a1a2e;color:white;padding:30px 20px;border-radius:16px}
+.team img{width:90px;height:90px;border-radius:50%;background:#ff9800;display:flex;align-items:center;justify-content:center;font-size:40px;margin:auto}
+footer{background:#111;color:#ccc;padding:18px;text-align:center;font-size:14px}
 </style>
 </head>
 <body>
+
 <header>
 <h1>🌉 SkillBridge AI</h1>
-<p>Learn Skills, Build Future</p>
-<p>Rural students kosam AI Career Guide</p>
-<a class="btn" href="#quiz">Take Free Quiz 👇</a>
+<p><b>Learn Skills, Build Future</b></p>
+<p>Rural Students Kosam AI Career Guide | 10th / Inter tarvatha em cheyalo teliyani vallakosam</p>
+<a class="btn" href="#demo">🚀 Live Demo Try Chey</a>
+<a class="btn btn2" href="#courses">📚 Courses Chudu</a>
+<br><br>
+<span class="badge">✨ 100% Free</span>
+<span class="badge">📱 Mobile Friendly</span>
+<span class="badge">🇮🇳 Telugu + English</span>
 </header>
 
+<section>
 <div class="card">
-<h3>✨ Manam Emi Chestham?</h3>
-<p>• 10th / Inter tarvatha em cheyalo cheptham<br>
-• Nee interest ni batti best course suggest chestham<br>
-• Free courses & Jobs chupistham</p>
+<h2>😟 Problem Enti?</h2>
+<p>Telangana / AP lo chala mandi rural students ki 10th, Inter tarvatha <b>em cheyalo teliyadu.</b></p>
+<p>❌ Career guidance ledu<br>❌ English lo unna courses ardham kavu<br>❌ Fees ekkuva ani bayam<br>❌ Evarini adagalo teliyadu</p>
 </div>
 
-<div class="card" id="quiz">
-<h3>🎯 Free Career Quiz</h3>
+<div class="card">
+<h2>💡 Ma Solution - SkillBridge AI</h2>
+<p>Manam AI tho simple ga, Telugu lo, Free ga career guide istham!</p>
+<div class="step"><b>Step 1:</b> Nee interest cheppu - Coding / Design / Business</div>
+<div class="step"><b>Step 2:</b> AI nee kosam best career suggest chesthundi</div>
+<div class="step"><b>Step 3:</b> Free courses + Jobs tho nee future build chey!</div>
+</div>
+
+<div class="card" id="demo">
+<h2>🎯 Live Demo - Free Career Quiz</h2>
 <p>Nee peru:</p>
-<input type="text" placeholder="Nee peru rayi">
+<input type="text" id="name" placeholder="Ex: Praneesha">
 <p>Neku em ante istam?</p>
-<select>
-<option>Computers / Coding</option>
-<option>Design / Drawing</option>
-<option>Business / Marketing</option>
-<option>Government Job</option>
+<select id="interest">
+<option value="coding">💻 Computers / Coding</option>
+<option value="design">🎨 Design / Drawing</option>
+<option value="business">📱 Business / Marketing</option>
+<option value="govt">📚 Government Job</option>
 </select>
-<p>Nee class:</p>
-<select>
-<option>10th</option>
+<p>Nee Class:</p>
+<select id="cls">
+<option>10th Class</option>
 <option>Inter 1st Year</option>
 <option>Inter 2nd Year</option>
 <option>Degree</option>
 </select>
-<button class="btn" onclick="alert('Super! Nee result: Nuvvu Coding / AI field lo super ga set avthav! All the best!')">See My Result</button>
+<button onclick="showResult()">Naa Result Chudu ✨</button>
+<div id="result"></div>
+</div>
+
+<div class="card" id="courses">
+<h2>🔥 Popular Free Courses</h2>
+<div class="course"><b>💻 Web Development</b><br>Website lu cheyadam nerchuko | Free: YouTube + freeCodeCamp<br><b>Salary: ₹25,000 - ₹60,000 / month</b></div>
+<div class="course"><b>🤖 AI & ChatGPT</b><br>AI tools tho earning | Free: YouTube + Coursera<br><b>Salary: ₹30,000 - ₹80,000 / month</b></div>
+<div class="course"><b>🎨 Graphic Design</b><br>Poster, Logo design | Free: Canva + YouTube<br><b>Salary: ₹20,000 - ₹50,000 / month</b></div>
+<div class="course"><b>📱 Digital Marketing</b><br>Instagram lo business | Free: Google Digital Garage<br><b>Salary: ₹20,000 - ₹45,000 / month</b></div>
 </div>
 
 <div class="card">
-<h3>📚 Popular Courses</h3>
-<p>💻 <b>Web Development</b> - Website lu cheyadam nerchuko<br>
-🤖 <b>AI & ChatGPT</b> - AI tho pani cheyadam<br>
-🎨 <b>Graphic Design</b> - Poster lu, Logo lu<br>
-📈 <b>Digital Marketing</b> - Instagram lo business</p>
+<h2>🛠️ Tech Stack</h2>
+<p>✅ HTML, CSS, JavaScript<br>✅ AI Logic - Interest based Recommendation<br>✅ Mobile First Design<br>✅ GitHub Pages Hosting</p>
 </div>
 
-<footer>Made with ❤️ by Praneesha | SkillBridge-AI Project</footer>
+<div class="team">
+<div style="font-size:50px">👩‍💻</div>
+<h2 style="color:white">Built By</h2>
+<h3 style="color:#ff9800;margin:0">Praneesha</h3>
+<p>Founder - SkillBridge AI<br>Upal, Telangana, India</p>
+<p style="font-size:13px;opacity:.8">Rural students kosam technology ni simple ga cheyali anede naa dream!</p>
+</div>
+
+<div class="card" style="text-align:center">
+<h2>💬 Doubt Unda?</h2>
+<p>WhatsApp lo adugu, nenu reply istha!</p>
+<a class="btn" href="https://wa.me/919999999999">WhatsApp Chey 💬</a>
+</div>
+</section>
+
+<footer>Made by Praneesha | SkillBridge AI © 2026 | For Rural Students of Telangana</footer>
+
+<script>
+function showResult(){
+var n=document.getElementById("name").value || "Friend";
+var i=document.getElementById("interest").value;
+var msg="";
+if(i=="coding") msg="💻 <b>Coding / AI Field</b> neeku best!<br>Start chey: Web Development<br>1. HTML/CSS nerchuko (1 month)<br>2. JavaScript nerchuko<br>3. Projects chey, Job kotti!";
+if(i=="design") msg="🎨 <b>Design Field</b> neeku best!<br>Start chey: Graphic Design<br>1. Canva lo practice chey<br>2. Photoshop nerchuko<br>3. Instagram lo portfolio pettu!";
+if(i=="business") msg="📱 <b>Business / Marketing</b> neeku best!<br>Start chey: Digital Marketing<br>1. Instagram page start chey<br>2. Google Digital Garage course chey<br>3. Small business ki marketing chey!";
+if(i=="govt") msg="📚 <b>Government Job</b> neeku best!<br>Start chey: Group / SSC<br>1. Daily 4 hours chaduvu<br>2. Previous papers practice chey<br>3. Current Affairs chudu!";
+var r=document.getElementById("result");
+r.style.display="block";
+r.innerHTML="Hi "+n+"! 🎉<br><br>"+msg+"<br><br>All the best! Nuvvu cheyagalavu! 💪";
+}
+</script>
 </body>
 </html>
