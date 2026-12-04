@@ -32,3 +32,132 @@ body{background:#F6F7FF;padding-bottom:90px}
 .ask{margin-top:10px;width:100%;background:#00B894;color:white;border:none;padding:10px;border-radius:9px;font-weight:bold;font-size:14px}
 .motive{background:white;margin:14px;border-radius:16px;padding:18px;box-shadow:0 3px 12px rgba(0,0,0,0.06)}
 .motive h3{color:#4A00E0;margin-bottom:8px}
+.motive p{font-size:14px;line-height:1.7;color:#333}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px}
+.skill{background:white;padding:14px;border-radius:14px;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,0.06)}
+.skill .e{font-size:26px}
+.skill b{font-size:13px;display:block;margin-top:5px}
+.skill p{font-size:11px;color:#636E72;margin-top:3px}
+.founder{background:linear-gradient(135deg,#4A00E0,#00B894);color:white;margin:14px;border-radius:18px;padding:20px;text-align:center}
+.founder .pic{width:70px;height:70px;background:white;color:#4A00E0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:bold;margin:0 auto 10px}
+.founder h3{font-size:18px}
+.founder p{font-size:13px;opacity:0.95;line-height:1.6;margin-top:6px}
+footer{text-align:center;padding:12px;color:#999;font-size:12px;line-height:1.6}
+.chat-icon{position:fixed;bottom:20px;right:20px;width:65px;height:65px;background:linear-gradient(135deg,#4A00E0,#00B894);border:none;border-radius:50%;font-size:28px;color:white;box-shadow:0 8px 20px rgba(0,0,0,0.3);z-index:9999}
+.chat-label{position:fixed;bottom:92px;right:10px;background:#2D3436;color:white;font-size:12px;padding:6px 10px;border-radius:10px;z-index:9999}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<div class="logo">🌉🤖</div>
+<h1>SkillBridge AI</h1>
+<div class="tagline">✨ Skills Today, Career Tomorrow ✨</div>
+<p class="sub">Career Guidance for Rural Students<br>From Sircilla to Success - In Simple English</p>
+<div class="badge">💯 100% FREE • NO FEES • FOR EVERYONE</div>
+</div>
+
+<div class="motive">
+<h3>🎯 Our Motive - Why SkillBridge?</h3>
+<p>Many rural students have talent but no guidance. They don't know <b>what to study, which skill to learn, or how to get a job.</b><br><br>
+<b>SkillBridge AI bridges that gap.</b> We give free, simple, step-by-step guidance in easy English - Study, English, Skills, Career & Jobs. No coaching fees. No confusion. Just clear direction.<br><br>
+<b>Our Promise:</b> Every student from a small village can build a big career - if they get the right guidance at the right time.</p>
+</div>
+
+<h2 style="padding:0 14px">🔥 Skills You Will Learn Here</h2>
+<div class="skills">
+<div class="skill"><div class="e">⌨️</div><b>Typing + Computer</b><p>40 WPM, MS Office</p></div>
+<div class="skill"><div class="e">🗣️</div><b>English Speaking</b><p>Daily Practice</p></div>
+<div class="skill"><div class="e">📊</div><b>Excel + Data</b><p>Data Analyst Skills</p></div>
+<div class="skill"><div class="e">🎨</div><b>Canva Design</b><p>Posters & Resume</p></div>
+<div class="skill"><div class="e">📱</div><b>Digital Marketing</b><p>Instagram + Ads</p></div>
+<div class="skill"><div class="e">💼</div><b>Interview Skills</b><p>Resume + Confidence</p></div>
+</div>
+
+<div class="menu">
+<button class="active" onclick="showTab('study',this)">📚 Study</button>
+<button onclick="showTab('english',this)">🗣️ English</button>
+<button onclick="showTab('career',this)">💼 Career</button>
+<button onclick="showTab('job',this)">📝 Job</button>
+</div>
+
+<div class="section active" id="study">
+<h2>📚 Study Guidance</h2><p class="sec-sub">After 10th, Inter Groups, Degree & Skills - Full Details</p>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>1. After 10th - What to Choose?</b><span>Tap ▼</span></div><div class="bar-body"><ul><li><b>Intermediate:</b> MPC, BiPC, CEC, MEC, HEC - For Degree + Govt Jobs</li><li><b>Polytechnic:</b> 3 Years - Mechanical, Electrical, Civil, Computer - Direct Job</li><li><b>ITI:</b> 1-2 Years - Electrician, Fitter - Quick Job</li><li><b>Paramedical:</b> Nursing, Lab Tech - Hospital Jobs</li></ul><button class="ask" onclick="askBot('What should I study after 10th?')">Ask Bot →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>2. Intermediate Groups</b><span>Tap ▼</span></div><div class="bar-body"><b>MPC:</b> Engineering, B.Sc, Defence, Data<br><b>BiPC:</b> MBBS, Nursing, Pharmacy, Agriculture<br><b>CEC:</b> CA, B.Com, Bank, Business<br><b>MEC:</b> BBA, B.Com Computers, Banking<br><b>HEC:</b> BA, UPSC, TSPSC, Teaching, Police<br><button class="ask" onclick="askBot('Which Intermediate group is best for me?')">Ask Bot →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>3. After Degree - What Next?</b><span>Tap ▼</span></div><div class="bar-body"><ul><li><b>BA / B.Com / B.Sc:</b> Govt Jobs, MBA, PG, Teaching, Banking</li><li><b>B.Tech / BCA:</b> IT Jobs, Software, Data Analyst</li><li><b>Professional:</b> CA, B.Ed, D.Ed, Nursing</li><li><b>Short Courses:</b> DCA, Tally, Excel, Digital Marketing - 3 to 6 Months</li></ul><button class="ask" onclick="askBot('What to do after Degree?')">Ask Bot →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>4. Skills You Must Learn</b><span>Tap ▼</span></div><div class="bar-body"><ul><li>Typing - 40 WPM</li><li>MS Office - Word, Excel, PowerPoint</li><li>English Speaking - 15 Mins Daily</li><li>Canva Design</li><li>Computer Basics - Email, Google</li></ul><button class="ask" onclick="askBot('Which skills should I learn first?')">Ask Bot →</button></div></div>
+</div>
+
+<div class="section" id="english">
+<h2>🗣️ English Learning</h2><p class="sec-sub">Daily Sentences, Grammar, Vocabulary & Speaking - From Basics</p>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>1. Daily English Sentences</b><span>Tap ▼</span></div><div class="bar-body">1. What is your name?<br>2. I want to learn English.<br>3. I am looking for a job.<br>4. Please help me.<br>5. How are you today?<br>6. I am from Sircilla.<br>7. Thank you very much.<br><button class="ask" onclick="askBot('Teach me daily English sentences')">Practice With Bot →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>2. Grammar - Easy Rules</b><span>Tap ▼</span></div><div class="bar-body"><b>Present:</b> I go, I am going<br><b>Past:</b> I went, I was going<br><b>Future:</b> I will go<br><b>Must Learn:</b> is, am, are, was, were, have, has, will<br><button class="ask" onclick="askBot('Teach me English grammar simply')">Learn With Bot →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>3. Vocabulary - Job Words</b><span>Tap ▼</span></div><div class="bar-body">Resume - Bio-data<br>Salary - Jeevitham<br>Experience - Anubhavam<br>Skill - Nipunatha<br>Interview - Job kosam adige prashnalu<br><button class="ask" onclick="askBot('Teach me English vocabulary for jobs')">Learn With Bot →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>4. Speaking Practice</b><span>Tap ▼</span></div><div class="bar-body">Step 1: Read 5 sentences daily<br>Step 2: Speak in front of mirror<br>Step 3: Talk with Bot in English<br>Step 4: Watch English videos with subtitles<br><button class="ask" onclick="askBot('I want speaking practice')">Start Practice →</button></div></div>
+</div>
+
+<div class="section" id="career">
+<h2>💼 Career Guidance</h2><p class="sec-sub">For Rural Students - Low Cost, High Future Careers</p>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>1. Data Analyst</b><span>Tap ▼</span></div><div class="bar-body"><b>Salary:</b> Rs.20,000 - 40,000<br><b>Skills:</b> Excel, SQL, Power BI<br><b>Course:</b> 6 Months | Free: YouTube + Google Certificate<br><button class="ask" onclick="askBot('How to become a Data Analyst?')">Full Roadmap →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>2. Digital Marketing</b><span>Tap ▼</span></div><div class="bar-body"><b>Salary:</b> Rs.15,000 - 30,000<br><b>Skills:</b> Instagram, Canva, SEO, Ads<br><b>Course:</b> 3 Months | Free: Google Digital Garage<br><button class="ask" onclick="askBot('How to learn Digital Marketing?')">Full Roadmap →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>3. IT / Computer Jobs</b><span>Tap ▼</span></div><div class="bar-body"><b>Jobs:</b> Data Entry, Computer Operator, Support<br><b>Skills:</b> Typing, Excel, MS Office<br><b>Salary:</b> Rs.12,000 - 20,000<br><button class="ask" onclick="askBot('How to get IT job as fresher?')">Ask Bot →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>4. Government Career</b><span>Tap ▼</span></div><div class="bar-body"><b>Jobs:</b> TSPSC, SSC, Police, Railway, Bank<br><b>Prepare:</b> Daily 2 Hours - Maths, English, GK<br><button class="ask" onclick="askBot('How to prepare for Govt Jobs?')">Govt Job Plan →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>5. Business Career</b><span>Tap ▼</span></div><div class="bar-body"><b>Ideas:</b> Kirana + Online, Tailoring, Beauty Parlour, Digital Services<br><b>Skills:</b> Marketing, Excel, Customer Handling<br><button class="ask" onclick="askBot('I want to start a business')">Business Ideas →</button></div></div>
+</div>
+
+<div class="section" id="job">
+<h2>📝 Job Preparation</h2><p class="sec-sub">Resume, Govt Jobs, Private Jobs & Interview - Step by Step</p>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>1. Fresher Resume</b><span>Tap ▼</span></div><div class="bar-body"><b>1.</b> Name + Phone + Email<br><b>2.</b> Career Objective: 2 Lines<br><b>3.</b> Education: 10th, Inter, Degree<br><b>4.</b> Skills: Typing, Excel, English, Canva<br><b>5.</b> No Experience? Write: "Fresher - Ready to Learn"<br><button class="ask" onclick="askBot('Make a resume for fresher')">Make My Resume →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>2. Government Jobs</b><span>Tap ▼</span></div><div class="bar-body"><b>Jobs:</b> TSPSC Group 4, SSC GD, Police, Railway, Post Office<br><b>Eligibility:</b> Inter / Degree<br><b>Apply:</b> tspsc.gov.in, ssc.gov.in<br><b>Prepare:</b> Maths, Reasoning, English, GK<br><button class="ask" onclick="askBot('List Government Jobs for Inter students')">Govt Jobs List →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>3. Private Jobs</b><span>Tap ▼</span></div><div class="bar-body"><b>Jobs:</b> Data Entry, Customer Support, Sales, Computer Operator<br><b>Apply:</b> Indeed, Naukri, Apna App, LinkedIn<br><b>Salary:</b> Rs.12,000 - 25,000<br><b>Tip:</b> Apply Daily 5 Jobs<br><button class="ask" onclick="askBot('How to get private job quickly?')">Private Job Tips →</button></div></div>
+<div class="bar"><div class="bar-head" onclick="toggle(this)"><b>4. Interview Preparation</b><span>Tap ▼</span></div><div class="bar-body"><b>Q1:</b> Tell me about yourself? - Name, Study, Skills, Goal<br><b>Q2:</b> Why this job? - I want to learn and grow<br><b>Q3:</b> Skills? - Typing, Excel, English<br><b>Tip:</b> Dress Clean, Reach 15 Mins Early, Smile<br><button class="ask" onclick="askBot('Teach me interview questions')">Practice Interview →</button></div></div>
+</div>
+
+<div class="founder">
+<div class="pic">P</div>
+<h3>👩‍💻 Created by Founder</h3>
+<p><b>Praneesha Mendhikar</b><br>
+Founder & Creator - SkillBridge AI<br>
+Sircilla, Telangana<br><br>
+<i>"I built SkillBridge AI because I want every rural student to get the guidance I wished I had. Your village does not decide your future - your skills do."</i></p>
+</div>
+
+<footer>SkillBridge AI • Skills Today, Career Tomorrow<br>Created by Founder Praneesha Mendhikar • Sircilla, Telangana<br>Live AI Bot + Website • SDG 4 - Quality Education, SDG 8 - Decent Work, SDG 5 - Gender Equality</footer>
+
+<div class="chat-label">💬 Tap to Chat!</div>
+<button class="chat-icon" onclick="openChat()">💬</button>
+
+<script>
+function showTab(id, btn){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelectorAll('.menu button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function toggle(el){ el.parentElement.classList.toggle('open'); }
+function openChat(){
+  if(window.botpressWebChat){ window.botpressWebChat.sendEvent({type:'show'}); }
+  else{ alert('Chat is loading... Wait 2 seconds and tap again!'); }
+}
+function askBot(q){
+  openChat();
+  setTimeout(function(){ try{ window.botpressWebChat.sendPayload({type:'text', text: q}); }catch(e){} }, 800);
+}
+</script>
+
+<script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
+<script>
+window.botpressWebChat.init({
+  "botId": "TO55TFFU",
+  "hostUrl": "https://cdn.botpress.cloud/webchat/v3.7",
+  "messagingUrl": "https://messaging.botpress.cloud",
+  "clientId": "TO55TFFU",
+  "botName": "SkillBridge AI",
+  "showCloseButton": true
+});
+</script>
+
+</body>
+</html>
