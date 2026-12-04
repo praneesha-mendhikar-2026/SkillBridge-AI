@@ -3,108 +3,108 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SkillBridge AI - Learn Skills, Build Future</title>
+<title>SkillBridge AI - Career Mentor</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f5f3ff;color:#333}
-.hero{background:linear-gradient(135deg,#6d28d9,#4c1d95);color:white;text-align:center;padding:40px 20px;border-radius:0 0 30px 30px}
-.hero h1{font-size:32px;margin:10px 0}
-.hero p{font-size:16px;opacity:.9}
-.btn{display:block;background:#f97316;color:white;padding:14px;margin:12px auto;max-width:300px;border-radius:50px;text-decoration:none;font-weight:bold;text-align:center}
-.btn2{background:white;color:#333}
-.card{background:white;margin:15px;padding:20px;border-radius:20px;box-shadow:0 4px 15px rgba(0,0,0,.08)}
-.card h2{color:#4c1d95;margin-bottom:10px}
-.card p,.card li{line-height:1.6;margin-bottom:6px}
-input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
-button{width:100%;background:#4c1d95;color:white;padding:14px;border:none;border-radius:10px;font-weight:bold;cursor:pointer}
-.dark{background:#1e1b4b;color:white;text-align:center}
-.dark h2{color:white}
-.orange{color:#f97316;font-size:22px;font-weight:bold}
-.footer{background:#111;color:white;text-align:center;padding:15px;font-size:13px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#FFF8E1}
+header{background:#FF6F00;color:white;padding:25px;text-align:center}
+header h1{font-size:32px}
+header p{margin-top:6px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:15px}
+.card{background:white;padding:20px;border-radius:15px;box-shadow:0 2px 8px #ddd}
+.card h2{color:#FF6F00;margin-bottom:8px;font-size:20px}
+.card p{color:#333;line-height:1.5;font-size:15px}
+.card button{margin-top:10px;background:#FF6F00;color:white;border:none;padding:10px 18px;border-radius:8px;font-size:15px;cursor:pointer}
+.quiz{background:white;margin:0 15px 15px;padding:20px;border-radius:15px}
+.quiz input, .quiz select{width:100%;padding:10px;margin:8px 0;border:1px solid #ddd;border-radius:8px}
+footer{text-align:center;padding:15px;color:#888;font-size:13px}
 </style>
 </head>
 <body>
-<div class="hero">
-<h1>🌉 SkillBridge AI</h1>
-<p><b>Learn Skills, Build Future</b></p>
-<p style="margin-top:10px">AI Career Guide For Rural Students | After 10th / Inter, What To Do Next?</p>
-<a class="btn" href="#quiz">🚀 Try Live Demo</a>
-<a class="btn btn2" href="#courses">📚 View Courses</a>
-<p style="margin-top:10px">✨ 100% Free &nbsp; 📱 Mobile Friendly</p>
-</div>
+
+<header>
+<h1>🤖 SkillBridge AI</h1>
+<p>Your Career Mentor - Study, English, Career and Jobs</p>
+<p>Simple Guidance in Easy English</p>
+</header>
+
+<div class="cards">
 <div class="card">
-<h2>😟 What Is The Problem?</h2>
-<p>Many rural students in Telangana / AP don't know what to do after 10th and Inter.</p>
-<p>❌ No career guidance</p>
-<p>❌ Courses in English are hard to understand</p>
-<p>❌ Fear of high fees</p>
-<p>❌ Don't know whom to ask</p>
+<h2>📚 Study Guidance</h2>
+<p>What to study after 10th, Intermediate or Degree?<br>Intermediate, Diploma, ITI, Degree and Professional Courses.</p>
+<button onclick="openBot('What should I study after Intermediate?')">Ask Bot 👉</button>
 </div>
+
 <div class="card">
-<h2>💡 Our Solution - SkillBridge AI</h2>
-<p>We give free career guidance in simple language with the help of AI!</p>
-<p><b>Step 1:</b> Tell your interest - Coding / Design / Business</p>
-<p><b>Step 2:</b> AI will suggest the best career for you</p>
-<p><b>Step 3:</b> Build your future with Free Courses + Jobs</p>
+<h2>🗣️ English Learning</h2>
+<p>Learn Daily English, Grammar, Vocabulary and Speaking Practice.<br>Start from basics and improve step by step.</p>
+<button onclick="openBot('I want to learn English')">Learn English 👉</button>
 </div>
-<div class="card" id="quiz">
-<h2>🎯 Live Demo - Free Career Quiz</h2>
-<p>Your Name:</p>
-<input type="text" id="name" placeholder="Ex: Praneesha">
-<p>What do you like?</p>
+
+<div class="card">
+<h2>💼 Career Guidance</h2>
+<p>Data Analyst, Digital Marketing, IT, HR, Finance and Government Jobs.<br>Skills, Free Courses and Step by Step Roadmap.</p>
+<button onclick="openBot('I need career guidance')">Get Career Guidance 👉</button>
+</div>
+
+<div class="card">
+<h2>📝 Job Preparation</h2>
+<p>Resume Writing, Interview Preparation, Government Jobs and Private Jobs.<br>How should a fresher prepare for a job?</p>
+<button onclick="openBot('How to write a resume?')">Get Job Tips 👉</button>
+</div>
+</div>
+
+<div class="quiz">
+<h2>🎯 Career Quiz - 30 Seconds</h2>
+<input type="text" id="name" placeholder="Enter Your Name">
+<select id="cls">
+<option>After 10th</option>
+<option>After Intermediate</option>
+<option>After Degree</option>
+</select>
 <select id="interest">
-<option value="coding">💻 Computers / Coding</option>
-<option value="design">🎨 Design / Drawing</option>
-<option value="business">💼 Business / Talking</option>
+<option>I like Computers</option>
+<option>I want a Government Job</option>
+<option>I want to do Business</option>
+<option>I want to improve my English</option>
 </select>
-<p>Your Class:</p>
-<select id="class">
-<option>10th Class</option>
-<option>Inter 1st Year</option>
-<option>Inter 2nd Year</option>
-</select>
-<button onclick="showResult()">See My Result ✨</button>
-<p id="result" style="margin-top:15px;font-weight:bold;color:#4c1d95"></p>
+<button onclick="showResult()" style="width:100%;background:#FF6F00;color:white;border:none;padding:12px;border-radius:8px;font-size:16px;cursor:pointer">See My Result</button>
+<p id="result" style="margin-top:10px;font-weight:bold;color:#FF6F00"></p>
 </div>
-<div class="card" id="courses">
-<h2>🔥 Popular Free Courses</h2>
-<p><b>💻 Web Development</b><br>Learn to make websites | Free: YouTube + freeCodeCamp<br>Salary: ₹25,000 - ₹60,000 / month</p>
-<hr><br>
-<p><b>🤖 AI & ChatGPT</b><br>Earn with AI tools | Free: YouTube + Coursera<br>Salary: ₹30,000 - ₹80,000 / month</p>
-<hr><br>
-<p><b>🎨 Graphic Design</b><br>Poster, Logo design | Free: Canva + YouTube<br>Salary: ₹20,000 - ₹50,000 / month</p>
-<hr><br>
-<p><b>📱 Digital Marketing</b><br>Business on Instagram | Free: Google Digital Garage<br>Salary: ₹20,000 - ₹45,000 / month</p>
-</div>
-<div class="card">
-<h2>🛠️ Tech Stack</h2>
-<p>✅ HTML, CSS, JavaScript</p>
-<p>✅ AI Logic - Interest based Recommendation</p>
-<p>✅ Mobile First Design</p>
-<p>✅ GitHub Pages Hosting</p>
-</div>
-<div class="card dark">
-<h2>👩‍💻 Built By</h2>
-<p class="orange">Praneesha</p>
-<p>Founder - SkillBridge AI<br>Upal, Telangana, India</p>
-<p style="font-size:14px;opacity:.8;margin-top:10px">My dream is to make technology simple for rural students!</p>
-</div>
-<div class="card" style="text-align:center">
-<h2>💬 Have A Doubt?</h2>
-<p>Ask me on WhatsApp, I will reply!</p>
-<a class="btn" href="https://wa.me/919999999999">WhatsApp Me 💬</a>
-</div>
-<div class="footer">Made by Praneesha | SkillBridge AI © 2026 | For Rural Students of Telangana</div>
+
+<footer>
+SkillBridge AI • Created by Praneesha Mendhikar • Sircilla<br>
+Live Bot + Website • SDG 4, 8, 5
+</footer>
+
 <script>
 function showResult(){
-let n=document.getElementById('name').value || "Friend";
-let i=document.getElementById('interest').value;
-let r="";
-if(i=="coding") r="Hello "+n+"! Best Career for you: Web Developer / AI Engineer. Start with HTML + Python. You can earn ₹40,000+ per month!";
-if(i=="design") r="Hello "+n+"! Best Career for you: Graphic Designer / UI Designer. Start with Canva + Figma. You can earn ₹35,000+ per month!";
-if(i=="business") r="Hello "+n+"! Best Career for you: Digital Marketer / Business Owner. Start with Instagram Marketing + Communication Skills!";
-document.getElementById('result').innerText=r;
+  let n = document.getElementById('name').value || 'Friend';
+  let i = document.getElementById('interest').value;
+  let r = document.getElementById('result');
+  if(i.includes('Computers')) r.innerText = n + ', Best Career: Data Entry + Digital Marketing! Month 1-2: Typing, Month 3-4: Excel and Canva, Month 5-6: Digital Marketing. Ask the Bot for the full roadmap!';
+  else if(i.includes('Government')) r.innerText = n + ', Best Option: Government Job Preparation! TSPSC, SSC, Police, Railway. Study 2 hours daily + English. Ask the Bot for the full plan!';
+  else if(i.includes('Business')) r.innerText = n + ', Best Option: Digital Marketing + Business! Learn Canva, Instagram Marketing and Excel. Ask the Bot!';
+  else r.innerText = n + ', Best Option: English Learning Corner! Learn English 15 minutes daily. Type "I want to learn English" in the Bot!';
+}
+function openBot(msg){
+  alert('Open the Chat on the bottom right and type: ' + msg);
+  window.botpressWebChat.sendEvent({type:'show'});
 }
 </script>
+
+<!-- BOTPRESS BOT -->
+<script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
+<script>
+window.botpressWebChat.init({
+  "botId": "TO55TFFU",
+  "hostUrl": "https://cdn.botpress.cloud/webchat/v3.7",
+  "messagingUrl": "https://messaging.botpress.cloud",
+  "clientId": "TO55TFFU",
+  "botName": "SkillBridge AI",
+  "showCloseButton": true
+});
+</script>
+
 </body>
 </html>
