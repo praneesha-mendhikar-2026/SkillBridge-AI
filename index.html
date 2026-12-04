@@ -3,93 +3,106 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SkillBridge AI - Career Mentor</title>
+<title>SkillBridge AI - Your Career Mentor</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
-body{background:#FFF8E1}
-header{background:#FF6F00;color:white;padding:25px;text-align:center}
-header h1{font-size:32px}
-header p{margin-top:6px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:15px}
-.card{background:white;padding:20px;border-radius:15px;box-shadow:0 2px 8px #ddd}
-.card h2{color:#FF6F00;margin-bottom:8px;font-size:20px}
-.card p{color:#333;line-height:1.5;font-size:15px}
-.card button{margin-top:10px;background:#FF6F00;color:white;border:none;padding:10px 18px;border-radius:8px;font-size:15px;cursor:pointer}
-.quiz{background:white;margin:0 15px 15px;padding:20px;border-radius:15px}
-.quiz input, .quiz select{width:100%;padding:10px;margin:8px 0;border:1px solid #ddd;border-radius:8px}
-footer{text-align:center;padding:15px;color:#888;font-size:13px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
+body{background:#F6F7FF}
+.hero{background:linear-gradient(135deg,#6C5CE7,#00B894);color:white;padding:35px 20px 55px;text-align:center;border-radius:0 0 30px 30px}
+.hero h1{font-size:34px}
+.hero p{margin-top:8px;opacity:0.9;font-size:15px}
+.hero .badge{display:inline-block;background:white;color:#6C5CE7;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:bold;margin-top:12px}
+.section{padding:20px 15px}
+.section h2{font-size:20px;margin-bottom:12px;color:#2D3436}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:white;padding:18px;border-radius:18px;box-shadow:0 4px 15px rgba(0,0,0,0.06)}
+.card .icon{font-size:28px}
+.card h3{font-size:17px;margin:8px 0 5px;color:#2D3436}
+.card p{font-size:13px;color:#636E72;line-height:1.5}
+.card button{margin-top:10px;width:100%;background:#6C5CE7;color:white;border:none;padding:10px;border-radius:10px;font-size:14px;font-weight:bold}
+.card:nth-child(2) button{background:#00B894}
+.card:nth-child(3) button{background:#E17055}
+.card:nth-child(4) button{background:#0984E3}
+.how{background:white;margin:0 15px 15px;padding:20px;border-radius:18px}
+.how h3{margin-bottom:10px}
+.how p{font-size:14px;color:#636E72;line-height:1.8}
+.how b{color:#6C5CE7}
+footer{text-align:center;padding:15px;color:#999;font-size:12px;padding-bottom:100px}
+.mic-btn{position:fixed;bottom:20px;right:20px;width:65px;height:65px;background:linear-gradient(135deg,#6C5CE7,#00B894);border:none;border-radius:50%;font-size:28px;color:white;box-shadow:0 8px 20px rgba(108,92,231,0.4);z-index:9999;cursor:pointer}
+.mic-label{position:fixed;bottom:92px;right:12px;background:#2D3436;color:white;font-size:12px;padding:6px 10px;border-radius:10px;z-index:9999}
+#listening{position:fixed;bottom:92px;right:12px;background:#E17055;color:white;font-size:12px;padding:6px 10px;border-radius:10px;display:none;z-index:9999}
 </style>
 </head>
 <body>
 
-<header>
+<div class="hero">
 <h1>🤖 SkillBridge AI</h1>
-<p>Your Career Mentor - Study, English, Career and Jobs</p>
-<p>Simple Guidance in Easy English</p>
-</header>
+<p>Your Personal Career Mentor<br>Study • English • Career • Jobs</p>
+<div class="badge">✨ 100% Free • Easy English • For Everyone</div>
+</div>
 
-<div class="cards">
+<div class="section">
+<h2>What do you want to learn today?</h2>
+<div class="grid">
 <div class="card">
-<h2>📚 Study Guidance</h2>
-<p>What to study after 10th, Intermediate or Degree?<br>Intermediate, Diploma, ITI, Degree and Professional Courses.</p>
-<button onclick="openBot('What should I study after Intermediate?')">Ask Bot 👉</button>
+<div class="icon">📚</div><h3>Study Guidance</h3><p>What to study after 10th, Intermediate or Degree? Best courses for you.</p>
+<button onclick="openBot('What should I study after Intermediate?')">Ask Now →</button>
 </div>
-
 <div class="card">
-<h2>🗣️ English Learning</h2>
-<p>Learn Daily English, Grammar, Vocabulary and Speaking Practice.<br>Start from basics and improve step by step.</p>
-<button onclick="openBot('I want to learn English')">Learn English 👉</button>
+<div class="icon">🗣️</div><h3>English Learning</h3><p>Daily English, Grammar, Vocabulary and Speaking Practice from basics.</p>
+<button onclick="openBot('I want to learn English')">Learn English →</button>
 </div>
-
 <div class="card">
-<h2>💼 Career Guidance</h2>
-<p>Data Analyst, Digital Marketing, IT, HR, Finance and Government Jobs.<br>Skills, Free Courses and Step by Step Roadmap.</p>
-<button onclick="openBot('I need career guidance')">Get Career Guidance 👉</button>
+<div class="icon">💼</div><h3>Career Guidance</h3><p>Data Analyst, Marketing, IT, HR, Finance. Skills, Courses & Roadmap.</p>
+<button onclick="openBot('I need career guidance')">Get Guidance →</button>
 </div>
-
 <div class="card">
-<h2>📝 Job Preparation</h2>
-<p>Resume Writing, Interview Preparation, Government Jobs and Private Jobs.<br>How should a fresher prepare for a job?</p>
-<button onclick="openBot('How to write a resume?')">Get Job Tips 👉</button>
+<div class="icon">📝</div><h3>Job Preparation</h3><p>Resume, Interview, Govt Jobs & Private Jobs. How to prepare as fresher?</p>
+<button onclick="openBot('How to write a resume?')">Get Job Tips →</button>
+</div>
 </div>
 </div>
 
-<div class="quiz">
-<h2>🎯 Career Quiz - 30 Seconds</h2>
-<input type="text" id="name" placeholder="Enter Your Name">
-<select id="cls">
-<option>After 10th</option>
-<option>After Intermediate</option>
-<option>After Degree</option>
-</select>
-<select id="interest">
-<option>I like Computers</option>
-<option>I want a Government Job</option>
-<option>I want to do Business</option>
-<option>I want to improve my English</option>
-</select>
-<button onclick="showResult()" style="width:100%;background:#FF6F00;color:white;border:none;padding:12px;border-radius:8px;font-size:16px;cursor:pointer">See My Result</button>
-<p id="result" style="margin-top:10px;font-weight:bold;color:#FF6F00"></p>
+<div class="how">
+<h3>🎤 How to Use? - Very Easy!</h3>
+<p><b>1.</b> Click the <b>Mic Button</b> at bottom right corner<br>
+<b>2.</b> Speak your question - Example: "I want to learn English"<br>
+<b>3.</b> Bot will listen and give you answer instantly!</p>
+<p style="margin-top:10px">Or just type in the chat box below.</p>
 </div>
 
 <footer>
 SkillBridge AI • Created by Praneesha Mendhikar • Sircilla<br>
-Live Bot + Website • SDG 4, 8, 5
+Live AI Bot + Website • SDG 4, 8, 5
 </footer>
 
+<div class="mic-label" id="micLabel">🎤 Tap Mic & Speak!</div>
+<div id="listening">🔴 Listening... Speak Now!</div>
+<button class="mic-btn" onclick="startVoice()" id="micBtn">🎤</button>
+
 <script>
-function showResult(){
-  let n = document.getElementById('name').value || 'Friend';
-  let i = document.getElementById('interest').value;
-  let r = document.getElementById('result');
-  if(i.includes('Computers')) r.innerText = n + ', Best Career: Data Entry + Digital Marketing! Month 1-2: Typing, Month 3-4: Excel and Canva, Month 5-6: Digital Marketing. Ask the Bot for the full roadmap!';
-  else if(i.includes('Government')) r.innerText = n + ', Best Option: Government Job Preparation! TSPSC, SSC, Police, Railway. Study 2 hours daily + English. Ask the Bot for the full plan!';
-  else if(i.includes('Business')) r.innerText = n + ', Best Option: Digital Marketing + Business! Learn Canva, Instagram Marketing and Excel. Ask the Bot!';
-  else r.innerText = n + ', Best Option: English Learning Corner! Learn English 15 minutes daily. Type "I want to learn English" in the Bot!';
-}
 function openBot(msg){
-  alert('Open the Chat on the bottom right and type: ' + msg);
   window.botpressWebChat.sendEvent({type:'show'});
+  setTimeout(()=>{ window.botpressWebChat.sendEvent({type:'message', text: msg}); }, 800);
+}
+
+function startVoice(){
+  document.getElementById('listening').style.display='block';
+  document.getElementById('micLabel').style.display='none';
+  const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if(!SpeechRecognition){ alert('Voice is not supported in this browser. Please type in chat.'); document.getElementById('listening').style.display='none'; return; }
+  const rec = new SpeechRecognition();
+  rec.lang = 'en-IN';
+  rec.interimResults = false;
+  rec.onresult = function(e){
+    const text = e.results[0][0].transcript;
+    document.getElementById('listening').style.display='none';
+    document.getElementById('micLabel').style.display='block';
+    window.botpressWebChat.sendEvent({type:'show'});
+    setTimeout(()=>{ window.botpressWebChat.sendEvent({type:'message', text: text}); }, 800);
+  };
+  rec.onerror = function(){ document.getElementById('listening').style.display='none'; document.getElementById('micLabel').style.display='block'; };
+  rec.onend = function(){ document.getElementById('listening').style.display='none'; document.getElementById('micLabel').style.display='block'; };
+  rec.start();
 }
 </script>
 
