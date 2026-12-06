@@ -7,16 +7,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+a{text-decoration:none!important;border-bottom:none!important}
 body{background:#f6f8ff;color:#1a1a2e}
 header{background:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 15px rgba(0,0,0,.08)}
 .logo{font-size:22px;font-weight:800;color:#4f46e5}.logo span{color:#ff5a5f}
-nav a{margin:0 10px;text-decoration:none;color:#333;font-weight:600;font-size:14px}
+nav a{margin:0 10px;color:#333;font-weight:600;font-size:14px}
 nav a:hover{color:#4f46e5}
 .btn{background:#4f46e5;color:#fff!important;padding:10px 18px;border-radius:30px}
 .hero{background:linear-gradient(135deg,#4f46e5,#7c3aed,#ec4899);color:#fff;padding:60px 5%;display:flex;gap:30px;align-items:center;flex-wrap:wrap}
 .hero-text{flex:1;min-width:280px}.hero-text h1{font-size:38px;line-height:1.2}.hero-text h1 span{color:#ffe066}
 .hero-text p{margin:16px 0;opacity:.95;line-height:1.6}
-.hero-btns a{display:inline-block;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:700;margin-right:10px}
+.hero-btns a{display:inline-block;padding:12px 22px;border-radius:30px;font-weight:700;margin-right:10px}
 .white{background:#fff;color:#4f46e5}.yellow{background:#ffe066;color:#1a1a2e}
 .hero-card{background:#fff;color:#222;border-radius:20px;padding:22px;width:320px;box-shadow:0 15px 30px rgba(0,0,0,.2)}
 .hero-card h3{color:#4f46e5}.hero-card ul{margin:12px 0 12px 18px;line-height:1.8;font-size:14px}
@@ -24,10 +25,10 @@ nav a:hover{color:#4f46e5}
 .section{padding:50px 5%}.section h2{text-align:center;font-size:28px;margin-bottom:8px}.section p.sub{text-align:center;color:#666;margin-bottom:30px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
 .card{background:#fff;padding:22px;border-radius:18px;box-shadow:0 5px 20px rgba(0,0,0,.06);border-top:5px solid #4f46e5}
-.card h3{margin:8px 0}.card p{font-size:14px;color:#555;line-height:1.6}.card a{display:inline-block;margin-top:12px;color:#4f46e5;font-weight:700;text-decoration:none;font-size:14px}
+.card h3{margin:8px 0}.card p{font-size:14px;color:#555;line-height:1.6}.card a{display:inline-block;margin-top:12px;color:#4f46e5;font-weight:700;font-size:14px}
 .purple{border-color:#7c3aed}.pink{border-color:#ec4899}.green{border-color:#10b981}.orange{border-color:#f59e0b}.blue{border-color:#3b82f6}
 .bar{background:#1e1b4b;color:#fff;padding:18px 5%;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;position:sticky;top:64px;z-index:90}
-.bar a{color:#fff;text-decoration:none;background:#ffffff22;padding:8px 16px;border-radius:30px;font-size:13px;font-weight:600}
+.bar a{color:#fff;background:#ffffff22;padding:8px 16px;border-radius:30px;font-size:13px;font-weight:600}
 .bar a:hover{background:#fff;color:#1e1b4b}
 .jobs{display:flex;gap:18px;flex-wrap:wrap}.job-box{flex:1;min-width:280px;background:#fff;padding:24px;border-radius:18px}
 .job-box li{margin:8px 0 8px 18px;font-size:14px;color:#444}
@@ -35,8 +36,7 @@ nav a:hover{color:#4f46e5}
 .english div{flex:1;min-width:260px}.pill{background:#fff;border:1px solid #ddd;padding:10px 14px;border-radius:12px;margin:6px 0;font-size:14px}
 footer{background:#111827;color:#fff;text-align:center;padding:30px 5%}
 footer b{color:#ffe066}
-/* Chat Button */
-.chat-float{position:fixed;right:20px;bottom:20px;z-index:999;width:68px;height:68px;background:linear-gradient(135deg,#4f46e5,#ec4899);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;box-shadow:0 10px 25px rgba(0,0,0,.3);cursor:pointer;text-decoration:none;animation:pulse 2s infinite}
+.chat-float{position:fixed;right:20px;bottom:20px;z-index:999;width:68px;height:68px;background:linear-gradient(135deg,#4f46e5,#ec4899);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;box-shadow:0 10px 25px rgba(0,0,0,.3);cursor:pointer;animation:pulse 2s infinite}
 @keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.08)}100%{transform:scale(1)}}
 .chat-label{position:fixed;right:95px;bottom:38px;background:#111827;color:#fff;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:600;z-index:999}
 @media(max-width:700px){.hero-text h1{font-size:30px}nav{display:none}.chat-label{display:none}}
@@ -52,122 +52,114 @@ footer b{color:#ffe066}
 <a href="#skills">Skills</a>
 <a href="#jobs">Jobs</a>
 <a href="#english">English</a>
-<a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank" class="btn">💬 Ask AI Mentor</a>
+<a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank" class="btn">Ask AI Mentor</a>
 </nav>
 </header>
 
-<!-- CAREER GUIDANCE BAR -->
 <div class="bar">
-<a href="#career">🎯 Career Guidance</a>
-<a href="#courses">📚 10th / Inter / Degree</a>
-<a href="#skills">💡 Skills</a>
-<a href="#jobs">💼 Govt Jobs</a>
-<a href="#jobs">🏢 Private Jobs</a>
-<a href="#english">🗣️ Simple English</a>
-<a href="#resume">📄 Resume & Interview</a>
+<a href="#career">Career Guidance</a>
+<a href="#courses">10th / Inter / Degree</a>
+<a href="#skills">Skills</a>
+<a href="#jobs">Govt Jobs</a>
+<a href="#jobs">Private Jobs</a>
+<a href="#english">Simple English</a>
+<a href="#resume">Resume and Interview</a>
 </div>
 
-<!-- HERO -->
 <section class="hero">
 <div class="hero-text">
-<span class="tag">✨ For Sircilla Rural Students • Free • Telugu + English</span>
+<span class="tag">For Rural Students of Sircilla | Free | English Support</span>
 <h1>Your Career,<br>Your Future.<br><span>Build It With SkillBridge AI.</span></h1>
-<p><b>Tagline:</b> “From Sircilla to Success — Learn Skills, Build Confidence, Get Jobs.”</p>
-<p>Many rural students don't know what to do after 10th, Inter or Degree. SkillBridge AI is your free, friendly AI Mentor. It will guide you step-by-step in simple English & Telugu.</p>
+<p><b>Tagline:</b> From Sircilla to Success - Learn Skills, Build Confidence, Get Jobs.</p>
+<p>Many rural students do not know what to do after 10th, Inter or Degree. SkillBridge AI is your free, friendly AI Mentor. It will guide you step by step in simple and easy English.</p>
 <div class="hero-btns">
-<a class="white" href="#career">🎯 Start Career Guidance →</a>
-<a class="yellow" href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">💬 Chat With AI Mentor</a>
+<a class="white" href="#career">Start Career Guidance</a>
+<a class="yellow" href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Chat With AI Mentor</a>
 </div>
-<p style="font-size:13px;margin-top:14px">👩‍🎓 Created by <b>Praneesha Mendhikar</b> | Annie Besant Women's College, Sircilla | For Every Rural Student</p>
+<p style="font-size:13px;margin-top:14px">Created by <b>Praneesha Mendhikar</b> | Annie Besant Womens College, Sircilla | For Every Rural Student</p>
 </div>
 <div class="hero-card">
-<h3>🤖 Hello! I am SkillBridge AI</h3>
+<h3>Hello! I am SkillBridge AI</h3>
 <p style="font-size:14px;color:#555">Ask me anything:</p>
 <ul>
-<li>After 10th, what to choose?</li>
-<li>MPC or CEC - which is best for me?</li>
-<li>After B.Com / B.Tech, what jobs?</li>
-<li>How to make Resume?</li>
+<li>After 10th, what should I choose?</li>
+<li>MPC or CEC - Which is best for me?</li>
+<li>After B.Com / B.Tech, what jobs can I get?</li>
+<li>How to make a Resume?</li>
 <li>How to speak English?</li>
 </ul>
-<a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank" style="display:block;text-align:center;background:#4f46e5;color:#fff;padding:12px;border-radius:12px;text-decoration:none;font-weight:700">Start Chatting Now →</a>
-<p style="font-size:12px;text-align:center;margin-top:10px;color:#888">Free • No Login • Telugu + English</p>
+<a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank" style="display:block;text-align:center;background:#4f46e5;color:#fff;padding:12px;border-radius:12px;font-weight:700">Start Chatting Now</a>
+<p style="font-size:12px;text-align:center;margin-top:10px;color:#888">Free | No Login Required</p>
 </div>
 </section>
 
-<!-- MOTIVE -->
 <section class="section" style="background:#fff">
-<h2>💛 Our Motive</h2>
-<p class="sub">Sircilla lo chala mandi talented students unnaru, kani career guidance ledu. Coaching ki ₹20,000 - ₹50,000 avuthundi. Andhuke nenu ee free website chesanu.</p>
+<h2>Our Motive</h2>
+<p class="sub">In Sircilla, many talented students are there, but they have no career guidance. Coaching costs Rs. 20,000 to Rs. 50,000. That is why I created this free website.</p>
 <div class="grid">
-<div class="card"><h3>🎯 1. Clear Guidance</h3><p>After 10th, Inter, Degree - em cheyyalo clear ga cheptham. Confusion undadhu.</p></div>
-<div class="card purple"><h3>💡 2. Practical Skills</h3><p>Job ki kavalsina real skills - Computer, Communication, AI Tools nerpincham.</p></div>
-<div class="card pink"><h3>💼 3. Jobs & Confidence</h3><p>Govt Jobs, Private Jobs, Resume, Interview - anni okate chota.</p></div>
-<div class="card green"><h3>🌸 4. Girls Empowerment</h3><p>Especially rural girls ki - nuvvu kuda pedda dreams chudochu, achieve cheyochu.</p></div>
+<div class="card"><h3>1. Clear Guidance</h3><p>After 10th, Inter, Degree - What to do next? We will show you clearly. No confusion.</p></div>
+<div class="card purple"><h3>2. Practical Skills</h3><p>Real skills needed for a job - Computer, Communication, AI Tools.</p></div>
+<div class="card pink"><h3>3. Jobs and Confidence</h3><p>Govt Jobs, Private Jobs, Resume, Interview - All in one place.</p></div>
+<div class="card green"><h3>4. Girls Empowerment</h3><p>Especially for rural girls - You can also dream big and achieve big.</p></div>
 </div>
 </section>
 
-<!-- CAREER GUIDANCE -->
 <section class="section" id="career">
-<h2>🎯 Career Guidance - Choose Your Path</h2>
-<p class="sub">Nee level select chesko. Nee future roadmap chudu.</p>
+<h2>Career Guidance - Choose Your Path</h2>
+<p class="sub">Select your level. See your future roadmap.</p>
 <div class="grid" id="courses">
-<div class="card"><div style="font-size:36px">📘</div><h3>After 10th Class</h3><p><b>Options:</b> Inter MPC, CEC, BiPC, Polytechnic, ITI, Vocational</p><p><b>Best for you if:</b> Maths ante istam → MPC | Business istam → CEC</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask AI → After 10th em cheyyali?</a></div>
-<div class="card purple"><div style="font-size:36px">📗</div><h3>Inter - MPC (Maths, Physics, Chemistry)</h3><p><b>After MPC:</b> B.Tech, B.Sc, NDA, Railway, Banking, Data Science, AI</p><p><b>Skills:</b> Maths + Computer + English = High Salary Jobs</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask AI → MPC Roadmap →</a></div>
-<div class="card pink"><div style="font-size:36px">📙</div><h3>Inter - CEC (Civics, Economics, Commerce)</h3><p><b>After CEC:</b> B.Com, BBA, CA, Law, UPSC, Bank Jobs, Business</p><p><b>Skills:</b> Tally, Excel, Communication, Banking Knowledge</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask AI → CEC Roadmap →</a></div>
-<div class="card green"><div style="font-size:36px">🎓</div><h3>Degree - B.Com</h3><p><b>After B.Com:</b> M.Com, MBA, CA, Bank PO, Govt Jobs, Accounting Jobs, Digital Marketing</p><p><b>Skills:</b> Tally Prime, GST, Excel, English Speaking</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask AI → B.Com Jobs →</a></div>
-<div class="card orange"><div style="font-size:36px">💻</div><h3>Degree - B.Tech / B.Sc</h3><p><b>After B.Tech:</b> Software Job, AI, Data Analyst, Govt Engineer, M.Tech, MBA</p><p><b>Skills:</b> Python, HTML, AI Tools, Communication</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask AI → B.Tech Jobs →</a></div>
-<div class="card blue"><div style="font-size:36px">🌟</div><h3>Others - I Don't Know What To Do</h3><p>Parledhu! Nuvvu okkadanivi kadu. Chala mandiki same doubt. AI Mentor tho matladu, nee interest batti best career suggest chesthundi.</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Take Free Career Quiz →</a></div>
+<div class="card"><div style="font-size:36px">📘</div><h3>After 10th Class</h3><p><b>Options:</b> Inter MPC, CEC, BiPC, Polytechnic, ITI, Vocational</p><p><b>Best for you if:</b> You like Maths - MPC | You like Business - CEC</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask AI - After 10th What To Do</a></div>
+<div class="card purple"><div style="font-size:36px">📗</div><h3>Inter - MPC (Maths, Physics, Chemistry)</h3><p><b>After MPC:</b> B.Tech, B.Sc, NDA, Railway, Banking, Data Science, AI</p><p><b>Skills:</b> Maths + Computer + English = High Salary Jobs</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask AI - MPC Roadmap</a></div>
+<div class="card pink"><div style="font-size:36px">📙</div><h3>Inter - CEC (Civics, Economics, Commerce)</h3><p><b>After CEC:</b> B.Com, BBA, CA, Law, UPSC, Bank Jobs, Business</p><p><b>Skills:</b> Tally, Excel, Communication, Banking Knowledge</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask AI - CEC Roadmap</a></div>
+<div class="card green"><div style="font-size:36px">🎓</div><h3>Degree - B.Com</h3><p><b>After B.Com:</b> M.Com, MBA, CA, Bank PO, Govt Jobs, Accounting Jobs, Digital Marketing</p><p><b>Skills:</b> Tally Prime, GST, Excel, English Speaking</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask AI - B.Com Jobs</a></div>
+<div class="card orange"><div style="font-size:36px">💻</div><h3>Degree - B.Tech / B.Sc</h3><p><b>After B.Tech:</b> Software Job, AI, Data Analyst, Govt Engineer, M.Tech, MBA</p><p><b>Skills:</b> Python, HTML, AI Tools, Communication</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask AI - B.Tech Jobs</a></div>
+<div class="card blue"><div style="font-size:36px">🌟</div><h3>Others - I Don't Know What To Do</h3><p>Do not worry! You are not alone. Many students have the same doubt. Talk to AI Mentor, it will suggest the best career based on your interest.</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Take Free Career Quiz</a></div>
 </div>
 </section>
 
-<!-- SKILLS -->
 <section class="section" id="skills" style="background:#eef2ff">
-<h2>💡 Skills - Job Ki Kavalsinavi</h2>
-<p class="sub">Degree chalu kadu, skills unte ne job vasthundi.</p>
+<h2>Skills - What You Need For A Job</h2>
+<p class="sub">A Degree Alone Is Not Enough, Skills Will Get You A Job.</p>
 <div class="grid">
-<div class="card"><h3>💻 Digital Skills</h3><p>MS Word, Excel, Google Sheets, Canva, PowerPoint, Typing, Internet, Email</p></div>
-<div class="card purple"><h3>🤖 AI Skills</h3><p>ChatGPT, Canva AI, Google Gemini, Prompt Writing, AI for Resume & Study</p></div>
-<div class="card pink"><h3>🗣️ Communication Skills</h3><p>Simple English Speaking, Self-Introduction, Group Discussion, Confidence</p></div>
-<div class="card green"><h3>💼 Job Skills</h3><p>Resume Making, Interview Practice, Time Management, Professional Behaviour</p></div>
+<div class="card"><h3>Digital Skills</h3><p>MS Word, Excel, Google Sheets, Canva, PowerPoint, Typing, Internet, Email</p></div>
+<div class="card purple"><h3>AI Skills</h3><p>ChatGPT, Canva AI, Google Gemini, Prompt Writing, AI for Resume and Study</p></div>
+<div class="card pink"><h3>Communication Skills</h3><p>Simple English Speaking, Self Introduction, Group Discussion, Confidence</p></div>
+<div class="card green"><h3>Job Skills</h3><p>Resume Making, Interview Practice, Time Management, Professional Behaviour</p></div>
 </div>
 </section>
 
-<!-- JOBS + RESUME -->
 <section class="section" id="jobs">
-<h2>💼 Jobs, Resume & Interview</h2>
+<h2>Jobs, Resume and Interview</h2>
 <div class="jobs">
-<div class="job-box"><h3>🏛️ Govt Jobs</h3><ul><li>TSPSC, SSC, Banking - IBPS PO / Clerk</li><li>Railway, Police, Post Office</li><li>Anganwadi, Panchayat Secretary</li><li>How to apply? Syllabus? Free Material?</li></ul><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask Govt Jobs Guide →</a></div>
-<div class="job-box"><h3>🏢 Private Jobs</h3><ul><li>Data Entry, Customer Support, Telecaller</li><li>Digital Marketing, Accounting, Computer Operator</li><li>Work From Home Jobs for Girls</li><li>How to find jobs in Sircilla / Hyderabad?</li></ul><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask Private Jobs Guide →</a></div>
+<div class="job-box"><h3>Govt Jobs</h3><ul><li>TSPSC, SSC, Banking - IBPS PO / Clerk</li><li>Railway, Police, Post Office</li><li>Anganwadi, Panchayat Secretary</li><li>How to apply? Syllabus? Free Material?</li></ul><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask Govt Jobs Guide</a></div>
+<div class="job-box"><h3>Private Jobs</h3><ul><li>Data Entry, Customer Support, Telecaller</li><li>Digital Marketing, Accounting, Computer Operator</li><li>Work From Home Jobs for Girls</li><li>How to find jobs in Sircilla / Hyderabad?</li></ul><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">Ask Private Jobs Guide</a></div>
 </div>
 <div class="jobs" style="margin-top:18px" id="resume">
-<div class="job-box" style="border-top:5px solid #ec4899"><h3>📄 Resume Builder</h3><p style="font-size:14px;color:#555">Simple ga, professional ga resume ela cheyyali?</p><ul><li>Step 1: Nee peru, education, skills rayi</li><li>Step 2: AI tho correct English lo marchu</li><li>Step 3: PDF chesi jobs ki apply cheyi</li></ul></div>
-<div class="job-box" style="border-top:5px solid #10b981"><h3>🎤 Mock Interview</h3><p style="font-size:14px;color:#555">Interview ante bayam vadhu. Practice cheste easy!</p><ul><li>“Tell me about yourself” - ela cheppali?</li><li>Top 20 Questions + Answers in Simple English</li><li>AI tho daily 5 mins practice</li></ul></div>
+<div class="job-box" style="border-top:5px solid #ec4899"><h3>Resume Builder</h3><p style="font-size:14px;color:#555">How to make a simple and professional resume?</p><ul><li>Step 1: Write your name, education, skills</li><li>Step 2: Correct it in good English with AI</li><li>Step 3: Make PDF and apply for jobs</li></ul></div>
+<div class="job-box" style="border-top:5px solid #10b981"><h3>Mock Interview</h3><p style="font-size:14px;color:#555">Do not fear interviews. Practice makes it easy.</p><ul><li>Tell me about yourself - How to answer?</li><li>Top 20 Questions and Answers in Simple English</li><li>Practice 5 minutes daily with AI</li></ul></div>
 </div>
 </section>
 
-<!-- ENGLISH -->
 <section class="section" id="english">
 <div class="english">
-<div><h2 style="text-align:left">🗣️ Simple English - Roju 10 Minutes</h2><p style="color:#555;line-height:1.7;margin:12px 0">English ante pedda grammar kadu. Roju konchem matladithe chalu. Nee AI Mentor neetho simple English lo matladuthundi.</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank" style="background:#f97316;color:#fff;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block">Practice English With AI →</a></div>
+<div><h2 style="text-align:left">Simple English - 10 Minutes Daily</h2><p style="color:#555;line-height:1.7;margin:12px 0">English is not about big grammar. Speaking a little every day is enough. Your AI Mentor will speak with you in simple English.</p><a href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank" style="background:#f97316;color:#fff;padding:12px 20px;border-radius:30px;font-weight:700;display:inline-block">Practice English With AI</a></div>
 <div>
-<div class="pill">✅ <b>Morning:</b> My name is Praneesha. I am from Sircilla.</div>
-<div class="pill">✅ <b>Interview:</b> I completed my Degree in B.Com. I am interested in Accounting.</div>
-<div class="pill">✅ <b>Job:</b> I can use MS Excel and Tally. I am a fast learner.</div>
-<div class="pill">✅ <b>Daily:</b> I am learning English every day. I will get a good job.</div>
+<div class="pill"><b>Morning:</b> My name is Praneesha. I am from Sircilla.</div>
+<div class="pill"><b>Interview:</b> I completed my Degree in B.Com. I am interested in Accounting.</div>
+<div class="pill"><b>Job:</b> I can use MS Excel and Tally. I am a fast learner.</div>
+<div class="pill"><b>Daily:</b> I am learning English every day. I will get a good job.</div>
 </div>
 </div>
 </section>
 
 <footer>
 <h3>SkillBridge AI</h3>
-<p>“From Sircilla to Success — Learn Skills, Build Confidence, Get Jobs.”</p>
-<p style="margin-top:12px">Created with ❤️ by <b>Praneesha Mendhikar</b> | Annie Besant Women's College, Sircilla, Telangana</p>
-<p style="font-size:13px;opacity:.7;margin-top:8px">Live Website: praneesha-mendhikar-2026.github.io/SkillBridge-AI | Live Chatbot: Botpress AI Mentor</p>
+<p>From Sircilla to Success - Learn Skills, Build Confidence, Get Jobs.</p>
+<p style="margin-top:12px">Created by <b>Praneesha Mendhikar</b> | Annie Besant Womens College, Sircilla, Telangana</p>
+<p style="font-size:13px;opacity:.7;margin-top:8px">SkillBridge AI - Career Guidance for Rural Students</p>
 </footer>
 
-<!-- CHAT FLOATING ICON -->
-<div class="chat-label">💬 Chat with AI Mentor</div>
+<div class="chat-label">Chat with AI Mentor</div>
 <a class="chat-float" href="https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/12/03/17/20261203174010-TO55TFFU.json" target="_blank">💬</a>
 
 </body>
