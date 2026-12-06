@@ -2,6 +2,8 @@
 SkillBridge AI - Learn Skills, Build Future
 ## 🔗 Project Links
 
+💻 GitHub Repo: https://github.com/praneesha-mendhikar-2026/SkillBridge-AI
+
 🌐 Live Website: https://praneesha-mendhikar-2026.github.io/SkillBridge-AI/?v=english2
 
 💾 Google Drive - Project Files: https://drive.google.com/file/d/1YSPMflnqL4A-jR_RDEFMbJWh1qIE1xzW/view?usp=drivesdk
